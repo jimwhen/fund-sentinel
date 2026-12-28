@@ -207,8 +207,8 @@ def send_qq_email(subject, html_body):
         return False
 
     msg = MIMEText(html_body, "html", "utf-8")
-    msg["From"] = Header(f"纪律账本哨兵 <{sender}>", "utf-8")
-    msg["To"] = Header(receiver, "utf-8")
+    msg["From"] = sender
+    msg["To"] = receiver
     msg["Subject"] = Header(subject, "utf-8")
 
     context = ssl.create_default_context()

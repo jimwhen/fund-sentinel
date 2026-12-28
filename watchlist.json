@@ -1,0 +1,112 @@
+{
+  "updated_at": "2026-12-28",
+  "note": "脱敏自纪律账本 v2.2：仅含公开基金代码、官网地址、单次定投门槛与警戒线关键词，绝无任何总资产金额",
+  "quarterly_dates": [
+    "01-26",
+    "04-26",
+    "07-26",
+    "11-01"
+  ],
+  "funds": [
+    {
+      "code": "007194",
+      "name": "长城短债A",
+      "asset_class": "bond",
+      "sub_class": "shortBond",
+      "dca_single_amount": 0,
+      "official_url": "https://www.ccfund.com.cn/main/jjcp/cache/007194.shtml",
+      "max_daily_drop_pct": 0.15,
+      "keywords": [
+        "违约",
+        "评级下调",
+        "大额赎回",
+        "巨额赎回",
+        "暂停赎回",
+        "清盘"
+      ]
+    },
+    {
+      "code": "000540",
+      "name": "国金金腾通货基A",
+      "asset_class": "bond",
+      "sub_class": "mmf",
+      "dca_single_amount": 0,
+      "official_url": "https://www.gfund.com/",
+      "max_daily_drop_pct": 0.05,
+      "keywords": [
+        "偏离度",
+        "负偏离",
+        "大额赎回",
+        "暂停赎回",
+        "清盘"
+      ]
+    },
+    {
+      "code": "012708",
+      "name": "东方红中证红利低波A",
+      "asset_class": "equity",
+      "sub_class": "dividend",
+      "dca_single_amount": 26,
+      "official_url": "https://www.dfham.com/",
+      "max_daily_drop_pct": null,
+      "keywords": [
+        "基金经理变更",
+        "指数编制",
+        "暂停申购",
+        "调整申购",
+        "限制规则",
+        "分红"
+      ]
+    },
+    {
+      "code": "008163",
+      "name": "南方标普红利低波50A",
+      "asset_class": "equity",
+      "sub_class": "dividend",
+      "dca_single_amount": 28,
+      "official_url": "https://www.nffund.com/main/jjcp/fundproduct/008163.shtml",
+      "max_daily_drop_pct": null,
+      "keywords": [
+        "基金经理变更",
+        "暂停申购",
+        "调整申购",
+        "限制规则",
+        "分红"
+      ]
+    },
+    {
+      "code": "017641",
+      "name": "摩根标普500(QDII)A",
+      "asset_class": "equity",
+      "sub_class": "sp500",
+      "dca_single_amount": 10,
+      "official_url": "https://www.cifm.com/fund/017641/",
+      "max_daily_drop_pct": null,
+      "keywords": [
+        "调整申购",
+        "限制规则",
+        "暂停申购",
+        "限购",
+        "暂停定期定额",
+        "恢复申购"
+      ]
+    },
+    {
+      "code": "096001",
+      "name": "大成标普等权(QDII)A",
+      "asset_class": "equity",
+      "sub_class": "sp500",
+      "dca_single_amount": 28,
+      "official_url": "https://www.dcfund.com.cn/main/fund/productdetail/index.shtml?product_code=096001",
+      "max_daily_drop_pct": null,
+      "keywords": [
+        "调整申购",
+        "限制规则",
+        "暂停申购",
+        "限购",
+        "暂停定期定额",
+        "恢复申购"
+      ]
+    }
+  ]
+}

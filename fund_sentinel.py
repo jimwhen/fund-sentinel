@@ -322,7 +322,7 @@ def main():
                 elif d_limit is not None:
                     headline = f"安全绿灯 · 当前限额 {ps['rawLimit']}（不影响 ¥{single_dca:g} 定投）"
         except Exception as e:
-            errors.append(f"{code} 申购限额页抓取异常: {e}")
+            errors.append(f"{code} 申购限额页抓取异常：{type(e).__name__}: {repr(e)}")
 
         if max_drop is not None:
             try:

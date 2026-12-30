@@ -2,7 +2,7 @@ name: Discipline Ledger Sentinel
 
 on:
   schedule:
-    - cron: '59 13 * * *'
+    - cron: '44 13 * * *'
   workflow_dispatch:
 
 permissions:

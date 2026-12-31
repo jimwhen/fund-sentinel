@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T22:46:39.074165+08:00",
-  "errors_count": 0,
+  "updated_at": "2026-12-31T21:37:30.846005+08:00",
+  "errors_count": 1,
   "fundStatus": {
     "007194": {
       "level": "safe",
@@ -10,9 +10,9 @@
       "blockedDays": 0,
       "verifiedSource": "live",
       "headline": "安全绿灯 · 当前限额 100.00万元（不影响 ¥0 定投）",
-      "lastCheck": "2026-12-30",
-      "dailyDropPct": -0.11,
-      "metricsNote": "云端自动巡检于 12-30 22:46"
+      "lastCheck": "2026-12-31",
+      "dailyDropPct": -0.06,
+      "metricsNote": "云端自动巡检于 12-31 21:37"
     },
     "000540": {
       "level": "safe",
@@ -24,7 +24,7 @@
       "headline": "安全绿灯 · 申购正常且无异常公告",
       "lastCheck": "2026-12-30",
       "dailyDropPct": 0.0,
-      "metricsNote": "云端自动巡检于 12-30 22:46"
+      "metricsNote": "云端自动巡检于 12-31 21:37"
     },
     "012708": {
       "level": "safe",
@@ -34,9 +34,9 @@
       "blockedDays": 0,
       "verifiedSource": "live",
       "headline": "安全绿灯 · 申购正常且无异常公告",
-      "lastCheck": "2026-12-30",
+      "lastCheck": "2026-12-31",
       "dailyDropPct": null,
-      "metricsNote": "云端自动巡检于 12-30 22:46"
+      "metricsNote": "云端自动巡检于 12-31 21:37"
     },
     "008163": {
       "level": "safe",
@@ -46,36 +46,132 @@
       "blockedDays": 0,
       "verifiedSource": "live",
       "headline": "安全绿灯 · 申购正常且无异常公告",
-      "lastCheck": "2026-12-30",
+      "lastCheck": "2026-12-31",
       "dailyDropPct": null,
-      "metricsNote": "云端自动巡检于 12-30 22:46"
+      "metricsNote": "云端自动巡检于 12-31 21:37"
     },
     "017641": {
       "level": "watch",
       "purchaseStatus": "suspended",
       "dailyLimit": 1.0,
       "limitSince": "2026-12-28",
-      "blockedDays": 2,
+      "blockedDays": 3,
       "verifiedSource": "live",
-      "headline": "暂停申购（限额 1.00元 < 单次定投 ¥10 · 连续 2/90 天）",
-      "lastCheck": "2026-12-30",
+      "headline": "暂停申购（限额 1.00元 < 单次定投 ¥10 · 连续 3/90 天）",
+      "lastCheck": "2026-12-31",
       "dailyDropPct": null,
-      "metricsNote": "云端自动巡检于 12-30 22:46"
+      "metricsNote": "云端自动巡检于 12-31 21:37"
     },
     "096001": {
-      "level": "safe",
+      "level": "watch",
       "purchaseStatus": "limited",
-      "dailyLimit": 50.0,
-      "limitSince": null,
-      "blockedDays": 0,
+      "dailyLimit": 10.0,
+      "limitSince": "2026-12-31",
+      "blockedDays": 1,
       "verifiedSource": "live",
-      "headline": "安全绿灯 · 当前限额 50.00元（不影响 ¥28 定投）",
-      "lastCheck": "2026-12-30",
+      "headline": "开放申购（限额 10.00元 < 单次定投 ¥28 · 连续 1/90 天）",
+      "lastCheck": "2026-12-31",
       "dailyDropPct": null,
-      "metricsNote": "云端自动巡检于 12-30 22:46"
+      "metricsNote": "云端自动巡检于 12-31 21:37"
     }
   },
   "notices": [
+    {
+      "id": "000540_AN202612311833463360_国金金腾通货币市场证券投",
+      "date": "2026-12-31",
+      "fundCode": "000540",
+      "fundName": "国金金腾通货基A",
+      "category": "常规公告",
+      "title": "国金金腾通货币市场证券投资基金基金合同更新",
+      "level": "safe",
+      "url": "https://www.gfund.com/",
+      "read": false,
+      "manual": false
+    },
+    {
+      "id": "000540_AN202612311833463327_国金金腾通货币市场证券投",
+      "date": "2026-12-31",
+      "fundCode": "000540",
+      "fundName": "国金金腾通货基A",
+      "category": "常规公告",
+      "title": "国金金腾通货币市场证券投资基金托管协议更新",
+      "level": "safe",
+      "url": "https://www.gfund.com/",
+      "read": false,
+      "manual": false
+    },
+    {
+      "id": "000540_AN202612311833420667_国金基金管理有限公司关于",
+      "date": "2026-12-31",
+      "fundCode": "000540",
+      "fundName": "国金金腾通货基A",
+      "category": "常规公告",
+      "title": "国金基金管理有限公司关于提醒投资者及时提供或更新身份资料信息的公告",
+      "level": "safe",
+      "url": "https://www.gfund.com/",
+      "read": false,
+      "manual": false
+    },
+    {
+      "id": "000540_AN202612311833420586_国金基金管理有限公司关于",
+      "date": "2026-12-31",
+      "fundCode": "000540",
+      "fundName": "国金金腾通货基A",
+      "category": "常规公告",
+      "title": "国金基金管理有限公司关于旗下部分基金修订基金合同、托管协议等法律文件的公告",
+      "level": "safe",
+      "url": "https://www.gfund.com/",
+      "read": false,
+      "manual": false
+    },
+    {
+      "id": "017641_AN202612311833446052_摩根标普500指数型发起",
+      "date": "2026-12-31",
+      "fundCode": "017641",
+      "fundName": "摩根标普500(QDII)A",
+      "category": "常规公告",
+      "title": "摩根标普500指数型发起式证券投资基金(QDII)招募说明书(更新)",
+      "level": "safe",
+      "url": "https://www.cifm.com/fund/017641/",
+      "read": false,
+      "manual": false
+    },
+    {
+      "id": "017641_AN202612311833444289_摩根标普500指数型发起",
+      "date": "2026-12-31",
+      "fundCode": "017641",
+      "fundName": "摩根标普500(QDII)A",
+      "category": "常规公告",
+      "title": "摩根标普500指数型发起式证券投资基金(QDII)(摩根标普500指数(QDII)人民币A份额)基金产品资料概要更新",
+      "level": "safe",
+      "url": "https://www.cifm.com/fund/017641/",
+      "read": false,
+      "manual": false
+    },
+    {
+      "id": "017641_AN202612311833420754_摩根基金管理(中国)有限",
+      "date": "2026-12-31",
+      "fundCode": "017641",
+      "fundName": "摩根标普500(QDII)A",
+      "category": "常规公告",
+      "title": "摩根基金管理(中国)有限公司关于取消旗下基金销售服务费费率优惠活动的公告",
+      "level": "safe",
+      "url": "https://www.cifm.com/fund/017641/",
+      "read": false,
+      "manual": false
+    },
+    {
+      "id": "096001_AN202612311833420604_关于大成标普500等权重",
+      "date": "2026-12-31",
+      "fundCode": "096001",
+      "fundName": "大成标普等权(QDII)A",
+      "category": "动态关注",
+      "title": "关于大成标普500等权重指数证券投资基金调整大额申购(含定期定额申购)的公告",
+      "level": "watch",
+      "url": "https://www.dcfund.com.cn/main/fund/productdetail/index.shtml?product_code=096001",
+      "read": false,
+      "manual": false
+    },
     {
       "id": "008163_AN202612301833347375_南方标普中国A股大盘红利",
       "date": "2026-12-30",
@@ -337,102 +433,6 @@
       "title": "大成基金管理有限公司关于旗下部分基金估值调整情况的公告",
       "level": "safe",
       "url": "https://www.dcfund.com.cn/main/fund/productdetail/index.shtml?product_code=096001",
-      "read": false,
-      "manual": false
-    },
-    {
-      "id": "012708_AN202612251833117183_东方红中证东方红红利低波",
-      "date": "2026-12-25",
-      "fundCode": "012708",
-      "fundName": "东方红中证红利低波A",
-      "category": "常规公告",
-      "title": "东方红中证东方红红利低波动指数证券投资基金托管协议",
-      "level": "safe",
-      "url": "https://www.dfham.com/",
-      "read": false,
-      "manual": false
-    },
-    {
-      "id": "012708_AN202612251833117082_东方红中证东方红红利低波",
-      "date": "2026-12-25",
-      "fundCode": "012708",
-      "fundName": "东方红中证红利低波A",
-      "category": "常规公告",
-      "title": "东方红中证东方红红利低波动指数证券投资基金基金合同",
-      "level": "safe",
-      "url": "https://www.dfham.com/",
-      "read": false,
-      "manual": false
-    },
-    {
-      "id": "012708_AN202612241833097947_上海东方证券资产管理有限",
-      "date": "2026-12-25",
-      "fundCode": "012708",
-      "fundName": "东方红中证红利低波A",
-      "category": "常规公告",
-      "title": "上海东方证券资产管理有限公司关于旗下部分基金调整销售费用、规范业绩比较基准表述、增设T类基金份额并修订法律文件的公告",
-      "level": "safe",
-      "url": "https://www.dfham.com/",
-      "read": false,
-      "manual": false
-    },
-    {
-      "id": "017641_AN202612231833049464_摩根基金管理(中国)有限",
-      "date": "2026-12-24",
-      "fundCode": "017641",
-      "fundName": "摩根标普500(QDII)A",
-      "category": "常规公告",
-      "title": "摩根基金管理(中国)有限公司直销交易平台费率优惠及停止部分业务服务公告",
-      "level": "safe",
-      "url": "https://www.cifm.com/fund/017641/",
-      "read": false,
-      "manual": false
-    },
-    {
-      "id": "096001_AN202612231833050296_大成基金管理有限公司关于",
-      "date": "2026-12-24",
-      "fundCode": "096001",
-      "fundName": "大成标普等权(QDII)A",
-      "category": "常规公告",
-      "title": "大成基金管理有限公司关于旗下部分基金估值调整情况的公告",
-      "level": "safe",
-      "url": "https://www.dcfund.com.cn/main/fund/productdetail/index.shtml?product_code=096001",
-      "read": false,
-      "manual": false
-    },
-    {
-      "id": "017641_AN202612241833087505_摩根基金管理(中国)有限",
-      "date": "2026-12-23",
-      "fundCode": "017641",
-      "fundName": "摩根标普500(QDII)A",
-      "category": "常规公告",
-      "title": "摩根基金管理(中国)有限公司系统维护及暂停直销渠道现金宝(摩根天添盈货币市场基金E类份额)部分交易业务的通知",
-      "level": "safe",
-      "url": "https://www.cifm.com/fund/017641/",
-      "read": false,
-      "manual": false
-    },
-    {
-      "id": "017641_AN202612231833035411_摩根基金管理(中国)有限",
-      "date": "2026-12-22",
-      "fundCode": "017641",
-      "fundName": "摩根标普500(QDII)A",
-      "category": "常规公告",
-      "title": "摩根基金管理(中国)有限公司系统维护通知",
-      "level": "safe",
-      "url": "https://www.cifm.com/fund/017641/",
-      "read": false,
-      "manual": false
-    },
-    {
-      "id": "017641_AN202612171832825313_摩根基金管理(中国)有限",
-      "date": "2026-12-18",
-      "fundCode": "017641",
-      "fundName": "摩根标普500(QDII)A",
-      "category": "动态关注",
-      "title": "摩根基金管理(中国)有限公司关于旗下部分基金调整申购、定期定额投资及转换转入业务限制规则的公告",
-      "level": "watch",
-      "url": "https://www.cifm.com/fund/017641/",
       "read": false,
       "manual": false
     }

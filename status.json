@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:00:08.648892+08:00",
+  "updated_at": "2027-01-03T03:07:50.446619+08:00",
   "errors_count": 0,
   "fundStatus": {
     "007194": {
@@ -12,7 +12,7 @@
       "headline": "安全绿灯 · 当前限额 100.00万元（不影响 ¥0 定投）",
       "lastCheck": "2026-12-31",
       "dailyDropPct": -0.06,
-      "metricsNote": "云端自动巡检于 01-02 05:00"
+      "metricsNote": "云端自动巡检于 01-03 03:07"
     },
     "000540": {
       "level": "safe",
@@ -24,7 +24,7 @@
       "headline": "安全绿灯 · 申购正常且无异常公告",
       "lastCheck": "2026-12-31",
       "dailyDropPct": 0.0,
-      "metricsNote": "云端自动巡检于 01-02 05:00"
+      "metricsNote": "云端自动巡检于 01-03 03:07"
     },
     "012708": {
       "level": "safe",
@@ -34,9 +34,9 @@
       "blockedDays": 0,
       "verifiedSource": "live",
       "headline": "安全绿灯 · 申购正常且无异常公告",
-      "lastCheck": "2027-01-02",
+      "lastCheck": "2027-01-03",
       "dailyDropPct": null,
-      "metricsNote": "云端自动巡检于 01-02 05:00"
+      "metricsNote": "云端自动巡检于 01-03 03:07"
     },
     "008163": {
       "level": "safe",
@@ -46,33 +46,33 @@
       "blockedDays": 0,
       "verifiedSource": "live",
       "headline": "安全绿灯 · 申购正常且无异常公告",
-      "lastCheck": "2027-01-02",
+      "lastCheck": "2027-01-03",
       "dailyDropPct": null,
-      "metricsNote": "云端自动巡检于 01-02 05:00"
+      "metricsNote": "云端自动巡检于 01-03 03:07"
     },
     "017641": {
       "level": "watch",
       "purchaseStatus": "suspended",
       "dailyLimit": 1.0,
       "limitSince": "2026-12-28",
-      "blockedDays": 5,
+      "blockedDays": 6,
       "verifiedSource": "live",
-      "headline": "暂停申购（限额 1.00元 < 单次定投 ¥10 · 连续 5/90 天）",
-      "lastCheck": "2027-01-02",
+      "headline": "暂停申购（限额 1.00元 < 单次定投 ¥10 · 连续 6/90 天）",
+      "lastCheck": "2027-01-03",
       "dailyDropPct": null,
-      "metricsNote": "云端自动巡检于 01-02 05:00"
+      "metricsNote": "云端自动巡检于 01-03 03:07"
     },
     "096001": {
       "level": "watch",
       "purchaseStatus": "limited",
       "dailyLimit": 10.0,
       "limitSince": "2026-12-31",
-      "blockedDays": 2,
+      "blockedDays": 3,
       "verifiedSource": "live",
-      "headline": "开放申购（限额 10.00元 < 单次定投 ¥28 · 连续 2/90 天）",
-      "lastCheck": "2027-01-02",
+      "headline": "开放申购（限额 10.00元 < 单次定投 ¥28 · 连续 3/90 天）",
+      "lastCheck": "2027-01-03",
       "dailyDropPct": null,
-      "metricsNote": "云端自动巡检于 01-02 05:00"
+      "metricsNote": "云端自动巡检于 01-03 03:07"
     }
   },
   "notices": [
